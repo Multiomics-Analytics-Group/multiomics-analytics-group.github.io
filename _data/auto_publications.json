@@ -18,9 +18,9 @@
     "abstract": "Background Adaptive laboratory evolution (ALE) is widely used to improve microbial fitness under defined selective pressures. Mutations accumulated during ALE may interact epistatically, with the effect of one mutation depending on another. Understanding these interactions can help explain adaptive phenotypes and inform combinatorial strain engineering, but experimentally testing all mutation combinations is impractical. We developed a computational framework that uses gene-pair co-occurrence and mutual exclusivity patterns to identify candidates for experimental investigation of epistasis. Results We applied the framework to a curated compendium of 141 Escherichia coli ALE experiments from ALEdb, using the Fisher exact test and DISCOVER as complementary statistical screens. Testing and multiple-testing correction were performed separately within each experiment, method, and direction (co-occurrence and mutual exclusivity). At a 5% false discovery rate threshold, the Fisher exact test identified 74 significant gene pairs, comprising 36 co-occurrences and 38 mutual exclusivities. DISCOVER identified 5 significant pairs, all for mutual exclusivity and also significant under the Fisher exact test. These shared pairs suggested alternative adaptive routes involving temperature tolerance, glycerol utilization, and associations between RNA polymerase subunit genes. The two methods produced similar expected overlaps for Fisher-significant pairs, but the broader null distributions of DISCOVER yielded larger raw p-values. Of the 69 pairs significant only under the Fisher exact test, 60 arose in experiments with multiple strain labels or involved a gene with only one distinct mutation recorded across all affected endpoints (final samples from lineages evolved in parallel), highlighting the need to examine genetic backgrounds and mutation origins when interpreting the results. Power analysis indicated that the Fisher exact test required 70 independent endpoints for co-occurrence and 215 for mutual exclusivity to achieve 80% power under pre-specified scenarios. We implemented the framework as a reusable Nextflow pipeline that automates statistical screening of ALEdb and user-supplied mutation datasets. Conclusions By combining gene-pair screening with mutation-level interpretation, this reproducible framework narrows the search space for experimental investigation of epistasis and can contribute to combinatorial strain design. The power analysis provides sample-size benchmarks for planning future ALE experiments with adequate power to screen for candidate genetic interactions.",
     "license": "CC0",
     "published_doi": null,
-    "image": null,
-    "image_source": null,
-    "image_caption": null,
+    "image": "public/auto/publications/10-64898-2026-11-12-766281.jpg",
+    "image_source": "https://www.biorxiv.org/content/biorxiv/early/2026/11/13/2026.11.12.766281/F1.large.jpg",
+    "image_caption": "Figure 1",
     "short": "ALE genetic interactions",
     "themes": [
       "microbes"
@@ -53,9 +53,9 @@
     "abstract": "Traditional machine learning models trained on gut microbiome abundance profiles can distinguish individuals with inflammatory bowel disease (IBD) from non-IBD individuals. However, their interpretation typically considers taxa in isolation, making it difficult to understand how associations between taxa contribute to predictions. Here, we inferred individual-specific microbial association networks from longitudinal metagenomics data of 106 individuals in HMP2/iHMP and used them to train and interpret graph neural network (GNN) models, which we compared with abundance-based models such as Random Forest (RF). Although RF achieved higher predictive performance (AUPRC ~0.59 vs 0.446), interpreting the GNNs revealed that their predictions relied on a densely connected module of co-abundant Bacteroidales species. Unlike the taxa prioritized by RF, these species were not differentially abundant between conditions. In an independent cohort, this module carried most of the predictive signal, and removing its associations reduced performance to near chance. These results show that coordinated association structure, rather than abundance shifts alone, is a feature of the IBD gut microbiome, and that interpreting GNNs can uncover such patterns that complement abundance-based analyses.",
     "license": "CC BY",
     "published_doi": null,
-    "image": null,
-    "image_source": null,
-    "image_caption": null,
+    "image": "public/auto/publications/10-64898-2026-10-27-762128.jpg",
+    "image_source": "https://www.biorxiv.org/content/biorxiv/early/2026/11/01/2026.10.27.762128/F1.large.jpg",
+    "image_caption": "Figure 1",
     "short": "IBD graph neural networks",
     "themes": [
       "graph-ml",
